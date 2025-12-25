@@ -1,0 +1,65 @@
+
+{
+  "navegador": {
+    "frases": ["abrir navegador", "abrir chrome", "abrir edge", "navegador"],
+    "exec": {
+      "win": [
+        { "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe" },
+        { "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe" },
+        { "path": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe" }
+      ]
+    }
+  },
+  "explorador": {
+    "frases": ["abrir explorador", "abrir arquivos", "abrir pasta", "explorador"],
+    "exec": { "win": [ { "path": "C:\\Windows\\explorer.exe" } ] }
+  },
+  "word": {
+    "frases": ["abrir word", "microsoft word", "word"],
+    "exec": {
+      "win": [
+        { "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE" },
+        { "path": "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\WINWORD.EXE" }
+      ]
+    }
+  },
+  "excel": {
+    "frases": ["abrir excel", "microsoft excel", "excel"],
+    "exec": {
+      "win": [
+        { "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE" },
+        { "path": "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\EXCEL.EXE" }
+      ]
+    }
+  },
+  "powerpoint": {
+    "frases": ["abrir powerpoint", "microsoft powerpoint", "powerpoint"],
+    "exec": {
+      "win": [
+        { "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\POWERPNT.EXE" },
+        { "path": "C:\\Program Files (x86)\\Microsoft Office\\root\\Office16\\POWERPNT.EXE" }
+      ]
+    }
+  },
+  "notepad": {
+    "frases": ["abrir bloco de notas", "bloco de notas", "notepad"],
+    "exec": { "win": [ { "path": "C:\\Windows\\system32\\notepad.exe" } ] }
+  },
+  "calculadora": {
+    "frases": ["abrir calculadora", "calculadora"],
+    "exec": { "win": [ { "path": "calc" } ] }
+  },
+  "terminal": {
+    "frases": ["abrir terminal", "abrir cmd", "prompt de comando"],
+    "exec": { "win": [ { "path": "cmd" } ] }
+  },
+  "vscode": {
+    "frases": ["abrir vscode", "visual studio code", "abrir code"],
+    "exec": {
+      "win": [
+        { "path": "C:\\Users\\%USERNAME%\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe" },
+        { "path": "C:\\Program Files\\Microsoft VS Code\\Code.exe" }
+      ]
+    }
+  }
+}

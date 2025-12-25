@@ -1,0 +1,25 @@
+env.bak/
+venv.bak/
+# Ignorar ambientes virtuais e arquivos temporários
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Ignorar arquivos de cache e IDEs
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Ignorar todos os arquivos .whl, exceto o PyAudio incluído
+*.whl
+!PyAudio-0.2.11-cp311-cp311-win_amd64.whl
